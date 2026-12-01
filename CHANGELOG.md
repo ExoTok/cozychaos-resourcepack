@@ -8,12 +8,10 @@ automatisch als Text ins GitHub-Release übernommen.
   Weihnachtsmütze. Platzierte Kürbisse bleiben Kürbisse. Das Kürbis-Sichtfeld beim Tragen ist ausgeschaltet.
   Nur für Dezember gedacht – im Januar wieder entfernen.
 - Stern: Ein Geschnitzter Kürbis mit dem Namen „Stern“ wird zum goldenen 3D-Stern, z. B. auf einem unsichtbaren
-  Rüstungsständer als Spitze für den Weihnachtsbaum.
+  Rüstungsständer als Spitze für den Weihnachtsbaum (auf dem Kopf doppelt so groß).
 - Geschenke: Papier mit dem Namen „Geschenk“, „Geschenk Grün“, „Geschenk Blau“, „Geschenk Gold“,
   „Geschenk Lila“, „Geschenk Weiß“ oder „Geschenk Pink“ wird zum
-  3D-Geschenkpaket mit Schleife, z. B. im (unsichtbaren) Rahmen.
-- Getränke: Eine Wasserflasche (oder jeder Trank) mit dem Namen „Kinderpunsch“, „Glühwein“ oder „Kakao“ bekommt
-  eine eigene Tasse bzw. ein Glas.
+  3D-Geschenkpaket mit Schleife, z. B. im (unsichtbaren) Rahmen auf dem Boden (steht aufrecht).
 
 ## 1.6.2 (26.11.2026)
 - Verzierte Tierrüstung im Inventar: Pferde-, Wolfs- und Nautilusrüstung zeigt die Verzierung jetzt auch im
