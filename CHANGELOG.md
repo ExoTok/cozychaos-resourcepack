@@ -3,6 +3,11 @@
 Neue Version: oben einen Abschnitt `## 1.x.x (Datum)` anlegen. Beim Veröffentlichen wird dieser Abschnitt
 automatisch als Text ins GitHub-Release übernommen.
 
+## 1.7.3 (01.12.2026)
+- Neu: Winterdorf-Getränke Kinderpunsch, Glühwein und Kakao mit eigenen, animierten Texturen (dampfend).
+- Im Rahmen auf dem Tisch stehen die Getränke als kleine 3D-Tassen mit aufsteigendem Dampf.
+- Die Getränke gibt es nur über Crafting-Rezepte (braucht das Datapack cozychaos-getraenke auf dem Server).
+
 ## 1.7.2 (01.12.2026)
 - Geschenke: im Rahmen jetzt etwa so groß wie der Rahmen selbst.
 

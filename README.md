@@ -21,6 +21,9 @@ und bietet das Pack den Spielern beim Beitreten an. In der `server.properties` w
 | Weihnachtsmütze (Dezember) | Geschnitzten Kürbis auf dem Kopf tragen |
 | Stern | Geschnitzten Kürbis am Amboss in **Stern** umbenennen |
 | Geschenk (rot, grün, blau, gold, lila, weiß, pink) | Papier am Amboss in **Geschenk**, **Geschenk Grün**, **Geschenk Blau**, **Geschenk Gold**, **Geschenk Lila**, **Geschenk Weiß** oder **Geschenk Pink** umbenennen |
+| Kinderpunsch | Werkbank: Glasflasche + Apfel + Süßbeeren + Zucker (braucht das Datapack auf dem Server) |
+| Glühwein | Werkbank: Glasflasche + Süßbeeren + Leuchtbeeren + Zucker (braucht das Datapack auf dem Server) |
+| Kakao | Werkbank: Glasflasche + Kakaobohnen + Zucker + Milcheimer (braucht das Datapack auf dem Server) |
 | Verzierte Tierrüstung | Pferde-, Wolfs- oder Nautilusrüstung am **Schmiedetisch** mit Vorlage + Material verzieren (braucht das Datapack auf dem Server) |
 
 ## Ordner

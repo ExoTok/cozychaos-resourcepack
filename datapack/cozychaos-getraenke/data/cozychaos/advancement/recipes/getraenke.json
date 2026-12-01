@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glass_bottle"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_bottle"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "cozychaos:kinderpunsch",
+      "cozychaos:gluehwein",
+      "cozychaos:kakao"
+    ]
+  }
+}

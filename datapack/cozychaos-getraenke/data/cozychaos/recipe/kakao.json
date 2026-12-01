@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "cozychaos_getraenke",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:cocoa_beans",
+    "minecraft:sugar",
+    "minecraft:milk_bucket"
+  ],
+  "result": {
+    "id": "minecraft:potion",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": "Kakao",
+      "minecraft:potion_contents": {
+        "custom_color": 7028262,
+        "custom_effects": [
+          {
+            "id": "minecraft:saturation",
+            "amplifier": 2,
+            "duration": 1
+          }
+        ]
+      }
+    }
+  }
+}
