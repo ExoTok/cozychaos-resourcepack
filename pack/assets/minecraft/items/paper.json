@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": "Geschenk",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_rot"
+        }
+      },
+      {
+        "when": "Geschenk Grün",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_gruen"
+        }
+      },
+      {
+        "when": "Geschenk Blau",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_blau"
+        }
+      },
+      {
+        "when": "Geschenk Gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_gold"
+        }
+      },
+      {
+        "when": "Geschenk Lila",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_lila"
+        }
+      },
+      {
+        "when": "Geschenk Weiß",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_weiss"
+        }
+      },
+      {
+        "when": "Geschenk Pink",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/geschenk_pink"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

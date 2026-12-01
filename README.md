@@ -18,6 +18,10 @@ und bietet das Pack den Spielern beim Beitreten an. In der `server.properties` w
 | Cola | Wasserflasche am Amboss in **Cola** umbenennen |
 | Pommes | Ofenkartoffel am Amboss in **Pommes** umbenennen |
 | Milchshake | Honigflasche am Amboss in **Milchshake** umbenennen |
+| Weihnachtsmütze (Dezember) | Geschnitzten Kürbis auf dem Kopf tragen |
+| Stern | Geschnitzten Kürbis am Amboss in **Stern** umbenennen |
+| Geschenk (rot, grün, blau, gold, lila, weiß, pink) | Papier am Amboss in **Geschenk**, **Geschenk Grün**, **Geschenk Blau**, **Geschenk Gold**, **Geschenk Lila**, **Geschenk Weiß** oder **Geschenk Pink** umbenennen |
+| Kinderpunsch, Glühwein, Kakao | Wasserflasche (oder Trank) am Amboss in **Kinderpunsch**, **Glühwein** oder **Kakao** umbenennen |
 | Verzierte Tierrüstung | Pferde-, Wolfs- oder Nautilusrüstung am **Schmiedetisch** mit Vorlage + Material verzieren (braucht das Datapack auf dem Server) |
 
 ## Ordner

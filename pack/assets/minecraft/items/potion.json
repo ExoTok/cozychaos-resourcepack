@@ -10,6 +10,27 @@
           "type": "minecraft:model",
           "model": "cozychaos:item/cola"
         }
+      },
+      {
+        "when": "Kinderpunsch",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/kinderpunsch"
+        }
+      },
+      {
+        "when": "Glühwein",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/gluehwein"
+        }
+      },
+      {
+        "when": "Kakao",
+        "model": {
+          "type": "minecraft:model",
+          "model": "cozychaos:item/kakao"
+        }
       }
     ],
     "fallback": {
